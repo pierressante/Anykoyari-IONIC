@@ -1,0 +1,7 @@
+{
+  "name": "pierrapp",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}

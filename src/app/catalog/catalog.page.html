@@ -1,0 +1,19 @@
+<ion-header class="ion-no-border">
+  <ion-toolbar>
+    <ion-title>Catalog</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <main class="catalog-content">
+    <div class="product-grid">
+      @for (product of products; track product.id) {
+      <a class="product-card" [routerLink]="['/product', product.id]">
+        <div class="product-image" [style.background-color]="product.accent"><img [src]="product.image" [alt]="product.name"></div>
+        <div class="product-meta"><h2>{{ product.name }}</h2><strong>{{ formatPrice(product.price) }}</strong></div>
+      </a>
+      }
+    </div>
+  </main>
+</ion-content>
+<app-bottom-nav></app-bottom-nav>

@@ -1,0 +1,15 @@
+:host { --ink: var(--color-ink); --muted: var(--color-muted); }
+ion-toolbar { --background: var(--color-pink-soft); --color: var(--color-ink); border: 0; }
+ion-content { --background: var(--color-paper); }
+ion-title { color: var(--color-ink); }
+ion-title { font-size: 15px; font-weight: 600; }
+.product-content { max-width: 620px; margin: 0 auto; padding-bottom: 38px; color: var(--ink); }
+.detail-image { aspect-ratio: 1.26; background: var(--color-violet); overflow: hidden; }
+.detail-image img { height: 100%; object-fit: cover; width: 100%; }
+.detail-copy { padding: 27px 22px 0; }
+.eyebrow { color: var(--muted); font-size: 11px; font-weight: 700; letter-spacing: .15em; margin: 0 0 12px; text-transform: uppercase; }
+.title-row { align-items: baseline; display: flex; gap: 16px; justify-content: space-between; }
+h1 { font-family: inherit; font-size: clamp(34px, 10vw, 53px); font-weight: 400; letter-spacing: -.06em; line-height: .98; margin: 0; }
+.title-row strong { font-size: 16px; font-weight: 600; white-space: nowrap; }
+.rule { border-top: 1px solid var(--color-line); margin: 24px 0 20px; }
+.description { color: var(--muted); font-size: 15px; line-height: 1.65; margin: 0; max-width: 470px; }

@@ -1,0 +1,14 @@
+:host {
+  --ink: var(--color-ink);
+}
+
+ion-toolbar { --background: var(--color-pink-soft); --color: var(--color-ink); border: 0; }
+ion-content { --background: var(--color-paper); }
+ion-title { color: var(--color-ink); font-weight: 600; }
+ion-title img { display: block; height: 34px; object-fit: contain; width: 134px; }
+.home-content { max-width: 620px; margin: 0 auto; padding: 22px; color: var(--ink); }
+.brand-banner { align-items: center; background: var(--color-pink-soft); color: var(--ink); display: flex; flex-direction: column; justify-content: center; min-height: 290px; text-decoration: none; }
+.discover-link { align-items: center; display: inline-flex; font-size: 12px; font-weight: 700; gap: 8px; }
+.discover-link ion-icon { font-size: 17px; }
+.brand-logo { height: auto; margin-bottom: 28px; max-width: 70%; width: 220px; }
+@media (min-width: 600px) { .home-content { padding-top: 56px; } .brand-banner { min-height: 340px; } }

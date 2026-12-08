@@ -1,0 +1,21 @@
+<ion-header class="ion-no-border">
+  <ion-toolbar>
+    <ion-title>Profile</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <main class="profile-content">
+    <section class="profile-heading">
+      <img class="avatar" [src]="profile.avatar" [alt]="profile.name">
+      <div><p class="eyebrow">Your profile</p><h1>{{ profile.name }}</h1><p class="username">{{ profile.username }}</p></div>
+    </section>
+    <section class="details-list">
+      <div class="detail-row"><div><span>Name</span><strong>{{ profile.name }}</strong></div></div>
+      <div class="detail-row"><div><span>Username</span><strong>{{ profile.username }}</strong></div></div>
+      <div class="detail-row"><div><span>Email</span><strong>{{ profile.email }}</strong></div></div>
+      <div class="detail-row"><div><span>Address</span><strong>{{ profile.address }}</strong></div></div>
+    </section>
+  </main>
+</ion-content>
+<app-bottom-nav></app-bottom-nav>

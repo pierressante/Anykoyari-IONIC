@@ -1,0 +1,12 @@
+:host { --ink: var(--color-ink); --muted: var(--color-muted); }
+ion-toolbar { --background: var(--color-pink-soft); --color: var(--color-ink); border: 0; }
+ion-content { --background: var(--color-paper); }
+ion-title { color: var(--color-ink); font-weight: 600; }
+.catalog-content { max-width: 680px; margin: 0 auto; padding: 22px 20px 36px; color: var(--ink); }
+.product-grid { display: grid; gap: 28px 14px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.product-card { color: var(--ink); text-decoration: none; }
+.product-image { aspect-ratio: .86; overflow: hidden; position: relative; }
+.product-image img { height: 100%; object-fit: cover; width: 100%; }
+.product-meta { align-items: start; display: flex; justify-content: space-between; padding-top: 11px; }
+.product-meta h2 { font: 500 14px var(--ion-font-family); margin: 0; }
+.product-meta strong { font-size: 14px; font-weight: 500; }

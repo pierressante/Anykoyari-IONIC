@@ -1,0 +1,18 @@
+<ion-header class="ion-no-border">
+  <ion-toolbar>
+    <ion-buttons slot="start"><ion-back-button defaultHref="/catalog" text=""></ion-back-button></ion-buttons>
+    <ion-title>Product details</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <main class="product-content">
+    <div class="detail-image" [style.background-color]="product.accent"><img [src]="product.image" [alt]="product.name"></div>
+    <div class="detail-copy">
+      <div class="title-row"><h1>{{ product.name }}</h1><strong>{{ formatPrice(product.price) }}</strong></div>
+      <div class="rule"></div>
+      <p class="description">{{ product.description }}</p>
+    </div>
+  </main>
+</ion-content>
+<app-bottom-nav></app-bottom-nav>
